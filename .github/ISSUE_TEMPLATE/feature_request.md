@@ -9,7 +9,5 @@ labels: enhancement
 
 ## Why / who it is for
 
-## Trello card
-
 ## Done when
 - [ ]

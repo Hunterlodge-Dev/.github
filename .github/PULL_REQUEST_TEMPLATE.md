@@ -4,8 +4,8 @@
 
 ## Why
 
-## Trello card
-<!-- Link the card (ticket ID format, e.g. HL-123, to be confirmed) -->
+## Related issue
+<!-- Optional. e.g. "Closes #12" to close the GitHub issue on merge. Write "None" if there isn't one. -->
 
 ## How it was tested
 - [ ] Tested locally
